@@ -1,39 +1,31 @@
 # C++ OOP Projects
 
-Two real-world object-oriented projects in C++, with data saved to files so records stay after the program closes.
+Two small C++ programs that use classes. Both save their data to files, so records stay after the program closes.
 
-| Project | Folder | What it does |
-|---|---|---|
-| Smart Bank | `smart-bank/bank.cpp` | Accounts with PIN login, deposit, withdraw, transfer and month-end |
-| Course Registration System | `course-registration/reg.cpp` | Students register for courses with prerequisite, seat and credit rules |
+## Projects
 
-## Smart Bank
+- **Smart Bank** (`smart-bank/bank.cpp`): accounts with a PIN, deposit, withdraw, transfer, and a month-end step. Savings accounts earn 1% interest. Current accounts allow a Rs 5000 overdraft and a Rs 100 monthly fee. Saves to `bank.txt`.
+- **Course Registration** (`course-registration/reg.cpp`): students register for courses. Rules: prerequisites, seat limits and an 18-credit cap. The admin password is `admin123`. Saves to `courses.txt` and `students.txt`.
 
-- Savings accounts earn 1% interest at month-end.
-- Current accounts allow an Rs 5000 overdraft and charge a Rs 100 fee.
-- Transfers between accounts and PIN-protected login.
-- Data saved in `bank.txt`.
-
-## Course Registration System
-
-- Student and admin roles (admin password: `admin123`).
-- Rules: prerequisites, seat limits and an 18-credit cap.
-- Admin can add courses and mark courses completed.
-- Data saved in `courses.txt` and `students.txt`.
-
-## OOP Concepts Used
-
-Abstract classes, inheritance, virtual functions and polymorphism, encapsulation, operator overloading, static members, exception handling, file streams and STL vectors.
-
-## How to Run
+## Run it
 
 ```
 g++ -std=c++11 smart-bank/bank.cpp -o bank && ./bank
 g++ -std=c++11 course-registration/reg.cpp -o reg && ./reg
 ```
 
-Use one-word names (use `_` for spaces) and enter numbers only at the menus.
+On Windows, use `bank.exe` and `reg.exe` instead of `./bank` and `./reg`.
+
+Use one-word names (use `_` for spaces). Type numbers only at the menus.
+
+## Concepts used
+
+Classes, inheritance, virtual functions, abstract classes, static members, operator overloading, exceptions, and file input/output.
+
+## What I found hardest
+
+[Aun: 2-3 lines in your own words.]
 
 ## Author
 
-Aun Haider Niazi - BS Information Engineering Technology, Foundation University Islamabad
+Aun Haider Niazi, BS Information Engineering Technology, Foundation University Islamabad (FUSST)
