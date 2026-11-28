@@ -22,10 +22,6 @@ Use one-word names (use `_` for spaces). Type numbers only at the menus.
 
 Classes, inheritance, virtual functions, abstract classes, static members, operator overloading, exceptions, and file input/output.
 
-## What I found hardest
-
-[Aun: 2-3 lines in your own words.]
-
 ## Author
 
 Aun Haider Niazi, BS Information Engineering Technology, Foundation University Islamabad (FUSST)
