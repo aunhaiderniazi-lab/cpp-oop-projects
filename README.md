@@ -5,7 +5,7 @@ Two small C++ programs that use classes. Both save their data to files, so recor
 ## Projects
 
 - **Smart Bank** (`smart-bank/bank.cpp`): accounts with a PIN, deposit, withdraw, transfer, and a month-end step. Savings accounts earn 1% interest. Current accounts allow a Rs 5000 overdraft and a Rs 100 monthly fee. Saves to `bank.txt`.
-- **Course Registration** (`course-registration/reg.cpp`): students register for courses. Rules: prerequisites, seat limits and an 18-credit cap. The admin password is `admin123`. Saves to `courses.txt` and `students.txt`.
+- **Course Registration** (`course-registration/reg.cpp`): students register for courses. Rules: prerequisites, seat limits and an 18-credit cap. Admin features are enabled by setting the `ADMIN_PASSWORD` environment variable; when it is unset or empty, admin access is disabled. There is no built-in `admin123` password. Saves to `courses.txt` and `students.txt`.
 
 ## Run it
 
