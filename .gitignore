@@ -1,0 +1,10 @@
+# Build artifacts
+bank
+bank.exe
+reg
+reg.exe
+
+# Runtime data saved in current working directory
+bank.txt
+courses.txt
+students.txt

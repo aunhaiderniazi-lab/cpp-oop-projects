@@ -219,8 +219,9 @@ public:
             try {
                 if (c == 1) {
                     cout << "Code Name(one word) Credits Seats Prereq(or none): ";
-                    string code = readWord(), n = readWord(), p = readWord();
+                    string code = readWord(), n = readWord();
                     int cr = readInt(), cp = readInt();
+                    string p = readWord();
                     if (cr <= 0 || cp <= 0) throw string("Credits and seats must be positive");
                     if (course(code)) throw string("Course already exists");
                     cs.emplace_back(code, n, cr, cp, p);
