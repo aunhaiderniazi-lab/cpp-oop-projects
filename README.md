@@ -257,14 +257,6 @@ students.txt    Course Registration saved students
 
 They are safe to delete to reset data. Built binaries are `bank`, `bank.exe`, `reg`, `reg.exe`.
 
-## Verification
-
-Built + ran both from repo source in isolated temp directories. Both compile with `-std=c++11 -Wall -Wextra`; output binaries run. Runtime checks passed; `git diff --check` passes.
-
-**Smart Bank tested:** create Savings + Current; PIN; deposit; withdraw; transfer; Savings 1%; Current Rs 100 monthly fee + Rs 5000 overdraft; month-end; persistence; no PIN in cleartext; printed balances.
-**Course Registration tested:** new/login; list/register/drop; schedule; prerequisites; `CS101`/`CS102`; seat limits; 18-credit cap; admin disabled; `ADMIN_PASSWORD`; admin add course; admin list + mark completed; persistence; no built-in `admin123`.
-**Admin tested:** `ADMIN_PASSWORD` enabled + disabled; add course; mark completed; list courses.
-
 ## Author
 
 Aun Haider Niazi, BS Information Engineering Technology, Foundation University Islamabad (FUSST)
