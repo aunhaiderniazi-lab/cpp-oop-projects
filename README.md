@@ -260,3 +260,7 @@ They are safe to delete to reset data. Built binaries are `bank`, `bank.exe`, `r
 ## Author
 
 Aun Haider Niazi, BS Information Engineering Technology, Foundation University Islamabad (FUSST)
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
