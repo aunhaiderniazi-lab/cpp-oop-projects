@@ -4,6 +4,8 @@ Two C++11 console programs that demonstrate classes, inheritance, virtual functi
 
 Repo: https://github.com/aunhaiderniazi-lab/cpp-oop-projects
 
+![Smart Bank program in a terminal](docs/screenshot.png)
+
 ## Projects
 
 | Project | Source | Runtime data | Output | What it does |
